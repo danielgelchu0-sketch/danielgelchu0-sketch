@@ -4,7 +4,7 @@
 Based in Harar, Ethiopia (UTC+3) • Open to **Junior Backend / Full-Stack Roles, Internships, and Remote Freelance Work**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-0F172A?style=flat-square&logo=vercel)](https://my-portifolio-website-ten.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in/danswe-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/danswe)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in/danswe-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/daniel-gelchu-30819b452)
 [![Email](https://img.shields.io/badge/Email-danielgelchu0%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:danielgelchu0@gmail.com)
 
 ---
